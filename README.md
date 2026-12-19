@@ -7,13 +7,17 @@ tap Check/Verify, then Next Task.
 
 ## Download
 
-- GitHub release: https://github.com/auntor69/pr-social-automator/releases/tag/v1.7.0
-- File: `PR-Social-Automator-1.7.0.apk`
-- Version: 1.7.0 (versionCode 8), package `com.prsocial.automator`
-- Size: 12,927,144 bytes
-- MD5: `09e06dee9f78f96772e46be745c10db2`
+- Version: 1.8.0 (versionCode 9), signed release build
+- File: `PR-Social-Automator-1.8.0-release.apk`
+- Package: `com.prsocial.automator`
+- Size: 10,760,285 bytes
+- SHA-256: `d282188682d119d15352dc809873a7654308b38c10e4c817728960e2ea9e04c2`
+- MD5: `b54dee91980b4fd9137657513d26debe`
+- Download link: see the latest release: https://github.com/auntor69/pr-social-automator/releases/latest
 
-> The source code is not open. This repository holds the product page and the release file only.
+> The source code is not open. This repository holds the product page only.
+> Before you install: this signed release cannot install over an older debug build.
+> Uninstall the old debug app first. Saved counters and settings start fresh.
 
 ## What it does
 
@@ -41,8 +45,9 @@ tap Check/Verify, then Next Task.
 
 The app does not use the PR.SOCIAL API and sends no data to the seller.
 
-## Changes in 1.7.0
+## Changes in 1.8.0
 
+- First signed release build. Signed with the PR Social Automator release key.
 - New Check delay setting.
 - Verify default names now include "Check my follow" and "Check my like".
 - Fix: the app comes back to the front when Instagram gives no answer. It no longer stays stuck on a post.
