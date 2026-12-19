@@ -7,12 +7,12 @@ tap Check/Verify, then Next Task.
 
 ## Download
 
-- Version: 1.8.0 (versionCode 9), signed release build
-- File: `PR-Social-Automator-1.8.0-release.apk`
+- Version: 1.9.0 (versionCode 10), signed release build
+- File: `PR-Social-Automator-1.9.0-release.apk`
 - Package: `com.prsocial.automator`
-- Size: 10,760,285 bytes
-- SHA-256: `d282188682d119d15352dc809873a7654308b38c10e4c817728960e2ea9e04c2`
-- MD5: `b54dee91980b4fd9137657513d26debe`
+- Size: 10,763,229 bytes
+- SHA-256: `9ec58c964dea318cf8afaba2221cfcfbb06d7e475ace98c6300d15ac99b1d2be`
+- MD5: `81309dfc2d1b933bd10f6c688de2a1fc`
 - Download link: see the latest release: https://github.com/auntor69/pr-social-automator/releases/latest
 
 > The source code is not open. This repository holds the product page only.
@@ -23,7 +23,7 @@ tap Check/Verify, then Next Task.
 
 - Runs only Instagram Follow and Like tasks. Comment tasks are always skipped. It never writes comments.
 - Confirms the action in Instagram first. It counts a task only after Instagram shows Following or Liked.
-- Follow limit: 50 follows in 30 minutes. After that, Follow tasks wait 6 hours. Like tasks keep running.
+- Follow limit: 50 follows in 30 minutes. After that, Follow tasks pause for the follow cooldown time. You set this time in minutes. Default 360 minutes (6 hours). Set 0 for no extra cooldown. Like tasks keep running.
 - "All slots are taken" goes to the next task. "No tasks" waits and reloads the page.
 - "Try Again" retries the task. It never solves or skips a security check.
 - Counters and cooldown are saved on the phone.
@@ -34,6 +34,7 @@ tap Check/Verify, then Next Task.
 - Slots wait after a confirmed task in seconds.
 - No-task refresh time in seconds.
 - Check delay: wait N seconds after returning from Instagram before it taps Check/Verify. Set 0 for instant.
+- Follow cooldown (min): pause for Follow tasks after the follow limit. Default 360. Set 0 for no extra cooldown.
 - Edit button names: Start, Next Task, Try Again, Verify, task texts, and Instagram button names. Verify default names include Verify, Check, Check Task, Check my follow and Check my like.
 
 ## Requirements
@@ -45,11 +46,17 @@ tap Check/Verify, then Next Task.
 
 The app does not use the PR.SOCIAL API and sends no data to the seller.
 
+## Changes in 1.9.0
+
+- Follow cooldown is now a setting: Follow cooldown (min). Default 360 minutes. Range 0 to 1440.
+- If you lower the cooldown during a running cooldown, the running cooldown becomes shorter at once.
+- Status messages show the cooldown time that you set.
+
 ## Changes in 1.8.0
 
-- First signed release build. Signed with the PR Social Automator release key.
+- First signed release build.
 - New Check delay setting.
 - Verify default names now include "Check my follow" and "Check my like".
-- Fix: the app comes back to the front when Instagram gives no answer. It no longer stays stuck on a post.
-- Fix: the verify timer is reset for each task. A later task no longer fails fast.
+- Fix: the app comes back to the front when Instagram gives no answer.
+- Fix: the verify timer is reset for each task.
 - Fix: old screen text from an earlier task no longer appears in problem reports.
