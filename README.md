@@ -7,12 +7,12 @@ tap Check/Verify, then Next Task.
 
 ## Download
 
-- Version: 1.9.0 (versionCode 10), signed release build
-- File: `PR-Social-Automator-1.9.0-release.apk`
+- Version: 1.9.1 (versionCode 11), signed release build
+- File: `PR-Social-Automator-1.9.1-release.apk`
 - Package: `com.prsocial.automator`
-- Size: 10,763,229 bytes
-- SHA-256: `9ec58c964dea318cf8afaba2221cfcfbb06d7e475ace98c6300d15ac99b1d2be`
-- MD5: `81309dfc2d1b933bd10f6c688de2a1fc`
+- Size: 10,763,225 bytes
+- SHA-256: `9c3c70aa108597a522c972cd98acc36dd4897ca355a128753ecf9bd9c2b51c8a`
+- MD5: `d8a818346a776c7569d8d648ecd1063c`
 - Download link: see the latest release: https://github.com/auntor69/pr-social-automator/releases/latest
 
 > The source code is not open. This repository holds the product page only.
@@ -45,6 +45,10 @@ tap Check/Verify, then Next Task.
 - Accessibility service turned ON for PR Social Automator.
 
 The app does not use the PR.SOCIAL API and sends no data to the seller.
+
+## Changes in 1.9.1
+
+- New signed build with version number 1.9.1. No behavior change from 1.9.0.
 
 ## Changes in 1.9.0
 
